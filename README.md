@@ -4,7 +4,7 @@
 
 Hono middleware for Cloudflare Worker's [rate limiting bindings](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/).
 
-Tested with Hono 4.13.x. Requires Hono `>=4.4.0` for `createMiddleware` variable typing.
+Requires Hono `>=4.4.0` for `createMiddleware` variable typing. CI tests Hono 4.4.0, 4.13.x, and 5.0.x.
 
 ## Install
 
@@ -99,7 +99,7 @@ Handlers chained after the middleware can read `c.var.rateLimitPassed`, or use t
 
 ## Development
 
-Use Node.js 22.12+ (or a supported newer Node.js release) and npm:
+Use Node.js 22.19+ (or a supported newer Node.js release) and npm:
 
 ```sh
 npm ci

@@ -21,3 +21,11 @@ jobs:
       - run: npm run typecheck
       - run: npm run build
       - run: npm test
+      - name: Check Hono 4 compatibility
+        run: |
+          for version in 4.13.24 4.4.0; do
+            echo "Testing Hono $version"
+            npm install --no-save --ignore-scripts "hono@$version"
+            npm run typecheck
+            npm test
+          done

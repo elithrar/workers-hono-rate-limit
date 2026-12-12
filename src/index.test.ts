@@ -405,9 +405,9 @@ describe("rateLimit integration behavior", () => {
 
 	it("should work with Hono env bindings pattern", async () => {
 		// This test demonstrates the recommended usage pattern with Cloudflare Workers env
-		interface Env {
+		type Env = {
 			RATE_LIMITER: RateLimitBinding;
-		}
+		};
 
 		const tracker = createTrackingRateLimiter(5);
 		const envApp = new Hono<{ Bindings: Env; Variables: { requestId: string } }>();
