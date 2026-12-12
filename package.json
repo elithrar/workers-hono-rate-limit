@@ -43,13 +43,13 @@
 		"hono": ">=4.4.0"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.4.0",
-		"@cloudflare/workers-types": "^5.20261012.1",
-		"hono": "^4.13.13",
-		"prettier": "^3.9.10",
+		"@cloudflare/vitest-plugin": "^1.11.3",
+		"@cloudflare/workers-types": "^5.20261210.1",
+		"hono": "^4.13.24",
+		"prettier": "^3.10.2",
 		"typescript": "^5.9.3",
 		"unbuild": "^3.6.1",
-		"vitest": "^5.0.3",
-		"wrangler": "^4.149.0"
+		"vitest": "^5.1.2",
+		"wrangler": "^4.173.1"
 	}
 }
