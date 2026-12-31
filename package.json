@@ -1,6 +1,6 @@
 {
 	"name": "@elithrar/workers-hono-rate-limit",
-	"version": "0.5.4",
+	"version": "0.5.5",
 	"type": "module",
 	"description": "Hono-compatible middleware for rate limiting requests with Cloudflare Workers.",
 	"scripts": {
@@ -43,13 +43,13 @@
 		"hono": ">=4.4.0"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "^1.11.3",
-		"@cloudflare/workers-types": "^5.20261210.1",
-		"hono": "^5.0.1",
-		"prettier": "^3.10.2",
+		"@cloudflare/vitest-plugin": "^1.13.2",
+		"@cloudflare/workers-types": "^5.20261229.1",
+		"hono": "^5.0.7",
+		"prettier": "^3.10.3",
 		"typescript": "^5.9.3",
 		"unbuild": "^3.6.1",
 		"vitest": "^5.1.2",
-		"wrangler": "^4.173.1"
+		"wrangler": "^4.177.0"
 	}
 }
